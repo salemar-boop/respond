@@ -1,0 +1,181 @@
+
+
+body {
+    margin: 0;
+    padding: 80px;
+    background: linear-gradient(to bottom, #fdfcfb, #e2d1c3);
+    font-family: "Helvetica Neue", sans-serif;
+    color: #2c2c2c;
+}
+
+article {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 60px;
+    border-radius: 14px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.08);
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 52px;
+    margin-bottom: 30px;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-top: 50px;
+    font-weight: 500;
+    color: #444;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.9;
+    margin-top: 15px;
+    color: #555;
+}
+
+
+
+@media screen and (max-width: 1024px) {
+
+    body {
+        padding: 60px;
+        background: linear-gradient(to bottom, #f8f7f5, #d9cfc4);
+    }
+
+    article {
+        padding: 50px;
+    }
+
+    h1 {
+        font-size: 44px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+}
+
+
+
+
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 40px;
+        background: #f4f1ec;
+    }
+
+    article {
+        padding: 40px;
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 36px;
+        text-align: center;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+
+
+
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 25px;
+        background: #ffffff;
+    }
+
+    article {
+        padding: 30px;
+        box-shadow: none;
+    }
+
+    h1 {
+        font-size: 30px;
+        letter-spacing: 0px;
+    }
+
+    h2 {
+        font-size: 20px;
+        color: #333;
+    }
+
+    p {
+        line-height: 1.7;
+    }
+}
+
+
+
+
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 20px;
+    }
+
+    article {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+}
+
+
+
+
+@media screen and (max-width: 320px) {
+
+    body {
+        padding: 15px;
+        background: #fafafa;
+    }
+
+    article {
+        padding: 15px;
+        border-radius: 6px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 16px;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+}
